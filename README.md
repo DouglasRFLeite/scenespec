@@ -1,5 +1,11 @@
 # scenespec
 
+[![Rust](https://img.shields.io/badge/rust-2D_renderer-f97316?style=flat-square&logo=rust&logoColor=white)](https://github.com/topics/rust)
+[![tiny-skia](https://img.shields.io/badge/tiny--skia-CPU_raster-1e293b?style=flat-square)](https://github.com/topics/tiny-skia)
+[![ffmpeg](https://img.shields.io/badge/ffmpeg-H.264_%2F_GIF-1e293b?style=flat-square&logo=ffmpeg&logoColor=white)](https://github.com/topics/ffmpeg)
+[![video](https://img.shields.io/badge/output-video_%7C_gif_%7C_png-1e293b?style=flat-square)](https://github.com/topics/video)
+[![License: MIT](https://img.shields.io/badge/license-MIT-1e293b?style=flat-square)](LICENSE)
+
 ![Replacing Headless Chrome with 4,800 Lines of Rust](docs/assets/cover.png)
 
 **`scenespec`** is a fast, headless-Chrome-free 2D video, GIF, and PNG renderer written in Rust. Feed it a declarative **SceneSpec v1** JSON file and get back an H.264 MP4 (with optional -14 LUFS audio mixing), a looping GIF, a static PNG, or a review contact sheet in seconds.
@@ -15,7 +21,7 @@
 
 Measured on a laptop running WSL2 (i7-13650HX, 15 GB RAM, RTX 3050 6 GB), 1080x1920 @ 30 fps, -14 LUFS:
 
-![Remotion vs. studio-render benchmarks](docs/assets/benchmarks.png)
+![Remotion vs. scenespec benchmarks](docs/assets/benchmarks.png)
 
 | Workload | Remotion (Headless Chrome) | `scenespec` (NVENC) | `scenespec` (CPU `libx264`) | Speedup |
 |---|---:|---:|---:|---:|
