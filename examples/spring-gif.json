@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "width": 840,
+  "height": 360,
+  "fps": 15,
+  "duration": 2.4,
+  "background": "#0a0d16",
+  "safe": { "top": 0, "bottom": 0, "side": 0 },
+  "coverAt": 1.2,
+  "root": {
+    "layout": "abs",
+    "w": 840,
+    "h": 360,
+    "children": [
+      {
+        "type": "pattern",
+        "w": 840,
+        "h": 360,
+        "pattern": { "kind": "dots", "cell": 24, "size": 1.2, "color": "rgba(148,163,184,0.10)" }
+      },
+      {
+        "x": 160,
+        "y": 90,
+        "w": 520,
+        "borderBox": true,
+        "pad": 32,
+        "radius": 18,
+        "fill": "#111827",
+        "border": { "w": 2, "color": "#f97316" },
+        "shadow": [{ "x": 0, "y": 16, "blur": 36, "spread": 0, "color": "rgba(0,0,0,0.45)" }],
+        "ty": ["mul", ["sub", 1, ["sp", 0.25, 14, 0.75, 110]], 64],
+        "scale": ["add", 0.88, ["mul", ["sp", 0.25, 14, 0.75, 110], 0.12]],
+        "opacity": ["sp", 0.25, 14, 0.75, 110],
+        "layout": "col",
+        "gap": 10,
+        "children": [
+          { "text": "SCENESPEC SPRING DEMO", "font": "JetBrains Mono", "weight": 600, "size": 15, "color": "#fb923c" },
+          { "text": "437.6 s -> 9.3 s", "font": "Outfit", "weight": 700, "size": 44, "color": "#f8fafc" },
+          { "text": "Rendered in Rust without headless Chrome.", "font": "Inter", "size": 18, "color": "#94a3b8" }
+        ]
+      }
+    ]
+  }
+}

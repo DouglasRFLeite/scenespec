@@ -1,0 +1,7 @@
+/target
+.DS_Store
+out/
+*.mp4
+*.mov
+*.wav
+*.m4a

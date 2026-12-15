@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "width": 1200,
+  "height": 628,
+  "fps": 30,
+  "duration": 1.0,
+  "background": "#0a0d16",
+  "safe": { "top": 0, "bottom": 0, "side": 0 },
+  "coverAt": 0.0,
+  "root": {
+    "layout": "abs",
+    "w": 1200,
+    "h": 628,
+    "children": [
+      {
+        "type": "pattern",
+        "w": 1200,
+        "h": 628,
+        "pattern": { "kind": "dots", "cell": 28, "size": 1.4, "color": "rgba(148,163,184,0.12)" }
+      },
+      {
+        "layout": "col",
+        "x": 64,
+        "y": 64,
+        "w": 1072,
+        "gap": 24,
+        "children": [
+          {
+            "layout": "row",
+            "gap": 12,
+            "children": [
+              {
+                "layout": "row",
+                "align": "center",
+                "pad": [8, 16, 8, 16],
+                "radius": 999,
+                "fill": "rgba(249,115,22,0.12)",
+                "border": { "w": 1.5, "color": "#f97316" },
+                "children": [
+                  { "text": "RUST · TINY-SKIA · NVENC", "font": "JetBrains Mono", "weight": 600, "size": 16, "color": "#fb923c", "letterSpacing": 1.2 }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Declarative JSON to 1080p Video in Seconds",
+            "font": "Outfit",
+            "weight": 700,
+            "size": 58,
+            "lineHeight": 1.08,
+            "color": "#f8fafc",
+            "maxW": 960
+          },
+          {
+            "text": "Zero headless Chrome. Bundled fonts, closed-form springs, and overlay caching in a single Rust binary.",
+            "font": "Inter",
+            "weight": 400,
+            "size": 24,
+            "lineHeight": 1.4,
+            "color": "#94a3b8",
+            "maxW": 880
+          },
+          {
+            "layout": "row",
+            "gap": 20,
+            "margin": [24, 0, 0, 0],
+            "children": [
+              {
+                "w": 340,
+                "borderBox": true,
+                "pad": 24,
+                "radius": 16,
+                "fill": "#111827",
+                "border": { "w": 1.5, "color": "#1f2937" },
+                "layout": "col",
+                "gap": 8,
+                "children": [
+                  { "text": "47.1x FASTER", "font": "JetBrains Mono", "weight": 600, "size": 14, "color": "#fb923c" },
+                  { "text": "437.6 s -> 9.3 s", "font": "Outfit", "weight": 700, "size": 32, "color": "#f8fafc" },
+                  { "text": "34.5 s 1080p Reel on a laptop", "font": "Inter", "size": 15, "color": "#94a3b8" }
+                ]
+              },
+              {
+                "w": 340,
+                "borderBox": true,
+                "pad": 24,
+                "radius": 16,
+                "fill": "#111827",
+                "border": { "w": 1.5, "color": "#1f2937" },
+                "layout": "col",
+                "gap": 8,
+                "children": [
+                  { "text": "84x FASTER", "font": "JetBrains Mono", "weight": 600, "size": 14, "color": "#38bdf8" },
+                  { "text": "37.9 s -> 0.45 s", "font": "Outfit", "weight": 700, "size": 32, "color": "#f8fafc" },
+                  { "text": "14 review stills + contact sheet", "font": "Inter", "size": 15, "color": "#94a3b8" }
+                ]
+              },
+              {
+                "w": 340,
+                "borderBox": true,
+                "pad": 24,
+                "radius": 16,
+                "fill": "#111827",
+                "border": { "w": 1.5, "color": "#1f2937" },
+                "layout": "col",
+                "gap": 8,
+                "children": [
+                  { "text": "170 FPS CORE", "font": "JetBrains Mono", "weight": 600, "size": 14, "color": "#4ade80" },
+                  { "text": "345 MB RSS", "font": "Outfit", "weight": 700, "size": 32, "color": "#f8fafc" },
+                  { "text": "Peak renderer memory", "font": "Inter", "size": 15, "color": "#94a3b8" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
